@@ -89,7 +89,7 @@ Citizen-reported allegations and officer inspection findings are represented sep
 ![Track Complaint](track-complaint.jpg)
 
 ### 6. Officer Dashboard
-![Officer Dashboard](Officer Dashboard.jpg)
+![Officer Dashboard](Officer%20Dashboard.jpg)
 
 ---
 
