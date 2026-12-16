@@ -1,8 +1,7 @@
 # GramWatch
-
 ### Track Public Works. Verify Progress. Raise Your Voice.
 
-**GramWatch** is a voice-first civic transparency platform designed to help rural communities monitor public works, report infrastructure problems and improve accountability at the Gram Panchayat level.
+GramWatch is a voice-first civic transparency platform designed to help rural communities monitor public works, report infrastructure problems and improve accountability at the Gram Panchayat level.
 
 It connects citizens and local officers through a shared platform where public works progress, citizen complaints, field inspections and corrective actions can be tracked.
 
@@ -72,38 +71,60 @@ Citizen-reported allegations and officer inspection findings are represented sep
 
 ---
 
+## Screenshots
+
+### 1. GramWatch Homepage
+![GramWatch Homepage](homepage.jpg)
+
+### 2. Citizen Portal
+![Citizen Home](citizen-home.jpg)
+
+### 3. Public Works
+![Public Works](public-works.jpg)
+
+### 4. Report a Problem
+![Report a Problem](report-problem.jpg)
+
+### 5. Track Complaint
+![Track Complaint](track-complaint.jpg)
+
+### 6. Officer Dashboard
+![Officer Dashboard](Officer Dashboard.jpg)
+
+---
+
 ## Technology Stack
 
-| Layer       | Technologies                 |
-| ----------- | ---------------------------- |
-| Frontend    | React, TypeScript, Vite      |
-| Backend     | Node.js, Express, TypeScript |
-| Database    | PostgreSQL                   |
-| Voice Input | Web Speech API               |
-| Containers  | Docker, Docker Compose       |
+| Layer | Technologies |
+|---|---|
+| Frontend | React, TypeScript, Vite |
+| Backend | Node.js, Express, TypeScript |
+| Database | PostgreSQL |
+| Voice Input | Web Speech API |
+| Containers | Docker, Docker Compose |
 
 ## Application Architecture
 
 ```text
-              CITIZENS
-                  |
-                  v
+             CITIZENS
+                 |
+                 v
           CITIZEN PORTAL
-                  |
-                  v
+                 |
+                 v
           EXPRESS BACKEND
-                  |
-                  v
+                 |
+                 v
              POSTGRESQL
-                  ^
-                  |
+                 ^
+                 |
           EXPRESS BACKEND
-                  ^
-                  |
-           OFFICER PORTAL
-                  ^
-                  |
-               OFFICERS
+                 ^
+                 |
+          OFFICER PORTAL
+                 ^
+                 |
+              OFFICERS
 ```
 
 Both portals use the same backend services and database to access relevant public works and accountability information.
@@ -119,13 +140,13 @@ GramWatch/
 |   |-- Dockerfile
 |   |-- package.json
 |   |-- .env.example
-|   |
+|
 |-- frontend/
 |   |-- public/
 |   |-- src/
 |   |-- Dockerfile
 |   |-- package.json
-|   |
+|
 |-- docker-compose.yml
 |-- .gitignore
 |-- README.md
@@ -171,21 +192,25 @@ Docker Compose builds and starts the application services.
 
 ### 5. Access the application
 
-Frontend:
-
+**Frontend:**
+```text
 http://localhost:5173
+```
 
-Citizen Portal:
-
+**Citizen Portal:**
+```text
 http://localhost:5173/citizen
+```
 
-Officer Portal:
+**Officer Portal:**
+```text
+http://localhost:5173/official
+```
 
-http://localhost:5173/officer/dashboard
-
-Backend:
-
-http://localhost:5000
+**Backend Health Check:**
+```text
+http://localhost:5000/api/health
+```
 
 ### 6. Check running containers
 
@@ -227,4 +252,4 @@ GramWatch aims to make public infrastructure information more accessible, encour
 
 GitHub: https://github.com/Techharitha1/GramWatch
 
-**Built for the Wispr Flow Hackathon.**
+Built for the Wispr Flow Hackathon.
